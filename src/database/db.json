@@ -1,0 +1,37 @@
+{
+  "professores": [
+    {
+      "id": "8aa9c7be-91ba-4b83-9ea2-b66973a85b23",
+      "nome": "Professor teste",
+      "email": "testeprofessor@email.com",
+      "senha": "$2b$10$mdQw1peZCIL/Cwz4d.MWpORx4fQp1ePLKQUmFhXFUAu9NSd7og/Bm",
+      "CREF": "123456-G/RN"
+    },
+    {
+      "id": "8aa9c7be-91ba-4b83-9ea2-b66973a85b23",
+      "nome": "Professor teste2",
+      "email": "testeprofessor2@email.com",
+      "senha": "$2b$10$mdQw1peZCIL/Cwz4d.MWpORx4fQp1ePLKQUmFhXFUAu9NSd7og/Bm",
+      "CREF": "123456-G/RN"
+    }
+  ],
+  "alunos": [
+    {
+      "id": "54004944-8325-48fa-b929-5334b5b3f17e",
+      "professorId": "8aa9c7be-91ba-4b83-9ea2-b66973a85b23",
+      "nome": "Teste da Silva",
+      "email": "testealuno@email.com",
+      "senha": "$2b$10$7z9HwwfdUSTguBVwtBhGFOsE7WkH6R55LrUI7xIt/WBboMbCx6jW2",
+      "objetivo": "Hipertrofia"
+    }
+  ],
+  "treinos": [],
+  "admins": [
+    {
+      "id": "8b2878cf-5811-478a-9696-2dd73f844f30",
+      "nome": "Administrador Mestre",
+      "email": "admin@email.com",
+      "senha": "$2b$10$KyFKoF6agQzmBb5.YjN5neTu58HWCIyZT33IBjlORAXjojP9tmoE2"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "api_gym",
+  "version": "1.0.0",
+  "description": "npm install express jsonwebtoken bcrypt express-validator lowdb mongodb dotenv mongoose",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.2",
+    "lowdb": "^7.0.1",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.0.0",
+    "nodemon": "^3.1.10",
+    "pug": "^3.0.3",
+    "uuid": "^13.0.0"
+  }
+}

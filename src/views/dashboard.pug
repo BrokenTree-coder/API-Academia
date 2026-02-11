@@ -1,0 +1,36 @@
+extends layouts/main.pug
+
+block content
+  h2 Professores Cadastrados
+  if professores.length > 0
+    table
+      thead
+        tr
+          th Nome
+          th Email
+          th CREF
+      tbody
+        each prof in professores
+          tr
+            td= prof.nome
+            td= prof.email
+            td= prof.CREF
+  else
+    p Nenhum professor encontrado.
+
+  h2 Alunos Cadastrados
+  if alunos.length > 0
+    table
+      thead
+        tr
+          th Nome
+          th Email
+          th Objetivo
+      tbody
+        each aluno in alunos
+          tr
+            td= aluno.nome
+            td= aluno.email
+            td= aluno.objetivo
+  else
+    p Nenhum aluno encontrado.
